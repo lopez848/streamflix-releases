@@ -2,7 +2,8 @@
   "version": 1,
   "providers": {
     "10": {
-      "status": "down"
+      "status": "down",
+      "minAppVersionCode": 86
     },
     "14": {
       "status": "up"
